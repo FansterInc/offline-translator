@@ -1,0 +1,4 @@
+PyQt6
+argostranslate
+torch
+torchvision
